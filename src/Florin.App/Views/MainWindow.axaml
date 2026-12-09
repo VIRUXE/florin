@@ -1,0 +1,31 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="using:Florin.App.ViewModels"
+        mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="600"
+        x:Class="Florin.App.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Width="900" Height="600"
+        Title="Florin">
+
+    <!-- Design-time DataContext so the VS/Rider previewer renders live data. -->
+    <Design.DataContext>
+        <vm:MainWindowViewModel />
+    </Design.DataContext>
+
+    <Border Padding="32">
+        <StackPanel Spacing="14" VerticalAlignment="Center">
+            <TextBlock Text="{Binding Title}" FontSize="34" FontWeight="Bold" />
+            <TextBlock Text="{Binding Tagline}" FontSize="16" Opacity="0.8" />
+            <Border Height="1" Background="{DynamicResource SystemControlForegroundBaseLowBrush}" Margin="0,8" />
+            <TextBlock FontSize="13" Opacity="0.7">
+                <Run Text="Domain model loaded:" />
+                <Run Text="{Binding EntityCount}" FontWeight="SemiBold" />
+                <Run Text="entities (EF Core + SQLite)." />
+            </TextBlock>
+            <TextBlock FontSize="13" Opacity="0.6"
+                       Text="Next: accounts tree + transaction register." />
+        </StackPanel>
+    </Border>
+</Window>

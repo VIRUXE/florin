@@ -1,0 +1,20 @@
+# Normalize to LF in the repo for all text; let Git decide what's text.
+* text=auto eol=lf
+
+# Explicitly text
+*.cs      text eol=lf
+*.axaml   text eol=lf
+*.csproj  text eol=lf
+*.sln     text eol=crlf
+*.props   text eol=lf
+*.targets text eol=lf
+*.json    text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.md      text eol=lf
+*.manifest text eol=lf
+
+# Binary
+*.ico binary
+*.png binary
+*.dll binary

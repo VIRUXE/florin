@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+artifacts/
+[Dd]ebug/
+[Rr]elease/
+*.suo
+.vs/
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Local app data / test documents
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Do NOT commit the original proprietary app or its assets
+/reference-binary/
